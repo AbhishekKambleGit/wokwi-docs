@@ -124,3 +124,33 @@ The following example simulates a button press on "btn1" for 200ms:
 - [Bounce vs non-bounce](https://wokwi.com/projects/288681423014986248)
 - [Simon Game](https://wokwi.com/projects/344891334169985618) - A memory game with 4 push buttons
 - [Diatonic Piano](https://wokwi.com/projects/291958456169005577) - A 8-note piano, use keys 1-8 to press the buttons and play the notes.
+### Simulator examples
+
+* [Basic example: Arduino and pushbutton, active-high](https://wokwi.com/projects/397990618860958721)
+* [Basic example: Arduino and pushbutton, active-low](https://wokwi.com/projects/397990611031240705)
+* [Bounce vs non-bounce](https://wokwi.com/projects/288681423014986248)
+* [Simon Game](https://wokwi.com/projects/344891334169985618) — A memory game with 4 push buttons
+* [Diatonic Piano](https://wokwi.com/projects/291958456169005577) — An 8-note piano; use keys 1–8 to press the buttons and play the notes
+
+### Practice exercises
+
+* **Q1:** [Blink an LED: ON for 1 second, OFF for 500 ms](https://wokwi.com/projects/483372019878023169)
+* **Q2:** [LED ON only when motion is detected AND it is dark](https://wokwi.com/projects/483372318672978945)
+* **Q3:** [LED ON only while the push button is pressed](https://wokwi.com/projects/483372399736317953)
+* **Q4:** [Toggle an LED on each button press, with debouncing](https://wokwi.com/projects/483372522609543169)
+* **Q5:** [4 LEDs run left to right, then back](https://wokwi.com/projects/483372602141963265)
+* **Q6:** [Traffic light](https://wokwi.com/projects/483372435384766465)
+* **Q7:** [Binary count 0 to 15 on 4 LEDs](https://wokwi.com/projects/483372558863023105)
+* **Q8:** [Potentiometer ADC value and voltage](https://wokwi.com/projects/483372671617474561)
+* **Q9:** [Automatic light with LDR](https://wokwi.com/projects/483372861316470785)
+* **Q10:** [Temperature and humidity with DHT22](https://wokwi.com/projects/483373000200402945)
+* **Q11:** [LED ON above 30 C, OFF below 28 C (NTC sensor on A0)](https://wokwi.com/projects/483372802535378945)
+* **Q12:** [Beep a buzzer 3 times each time the button is pressed](https://wokwi.com/projects/483372908762454017)
+* **Q13:** [Lamp ON/OFF through a relay using a push button](https://wokwi.com/projects/483373037939715073)
+* **Q14:** [Servo to 0, 90 and 180 degrees, 1 second gap](https://wokwi.com/projects/483373200170201089)
+* **Q15:** [Servo angle with potentiometer](https://wokwi.com/projects/483372273841099777)
+* **Q16:** [Motion: LED + buzzer + message](https://wokwi.com/projects/483372414113346561)
+* **Q17:** [Toggle LED with external interrupt](https://wokwi.com/projects/483372602181810177)
+* **Q18:** [Fade an LED in and out](https://wokwi.com/projects/483372723733816321)
+* **Q19:** [LED brightness with potentiometer](https://wokwi.com/projects/483372843396300801)
+* **Q20:** [Potentiometer level bar (0 to 4 LEDs)](https://wokwi.com/projects/483372978402595841)
